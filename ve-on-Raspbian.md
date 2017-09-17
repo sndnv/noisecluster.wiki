@@ -78,6 +78,3 @@
 ## Troubleshooting
 - **``ve`` is running without errors but no audio is heard**
   > ``raspi-config`` => ``Advanced Options`` => ``Audio`` => ``Force 3.5mm`` (or desired device) => ``Finish``
-
-- **TODO**
-  > TODO
