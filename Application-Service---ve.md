@@ -1,10 +1,4 @@
-1. Create run script ```/home/<service user>/ve/run.sh```
-```bash
-#!/bin/bash
-
-cd /home/<service user>/ve
-/usr/bin/java -cp ./conf/:ve-assembly-1.0.0.jar ve.Main
-```
+1. Get [scripts](https://github.com/sndnv/noisecluster/tree/master/ve/scripts)
 
 2. Add the following service ```/usr/lib/systemd/system/ve.service```:
 
@@ -12,8 +6,9 @@ cd /home/<service user>/ve
 [Unit]
 Description=Noisecluster Ve service
 [Service]
-ExecStart=/home/<service user>/ve/run.sh
-User=<service user>
+ExecStart=/opt/ve/ve_start.sh
+ExecStop=/opt/ve/ve_stop.sh
+User=ve
 Type=simple
 [Install]
 WantedBy=multi-user.target
