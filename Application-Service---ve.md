@@ -10,6 +10,7 @@ ExecStart=/opt/ve/ve_start.sh
 ExecStop=/opt/ve/ve_stop.sh
 User=ve
 Type=simple
+RemainAfterExit=yes
 [Install]
 WantedBy=multi-user.target
 ```
