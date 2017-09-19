@@ -1,5 +1,7 @@
 > [Home](https://github.com/sndnv/noisecluster/wiki)
 
+> [System Design](https://github.com/sndnv/noisecluster/wiki/System-Design)
+
 > [**Getting Started**](https://github.com/sndnv/noisecluster/wiki/Getting-Started)
 
 > Example Application Config:
