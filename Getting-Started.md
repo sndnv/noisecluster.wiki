@@ -16,7 +16,12 @@ edit <path to extracted application artifact>\conf\logback.xml
 
 2. **Run**
 ```
-<path to extracted application artifact>\bin\vili.bat
+<path to extracted application artifact>\bin\vili_start.bat
+```
+
+3. **Stop**
+```
+<path to extracted application artifact>\bin\vili_stop.bat
 ```
 
 ### ve
@@ -100,6 +105,12 @@ Replace the definitions of the ```APP_CLASSPATH``` variable with the following:
 ```
 set "APP_CLASSPATH=%APP_LIB_DIR%\..\conf\;%APP_LIB_DIR%\*"
 ```
+
+**OR**
+
+8. **Get the start/stop scripts**
+
+From [here](https://github.com/sndnv/noisecluster/tree/master/vili/scripts)
 
 ### ve
 Since ```ve``` has no unmanaged dependencies, a fat jar can be built directly:
